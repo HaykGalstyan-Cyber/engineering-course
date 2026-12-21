@@ -1,11 +1,27 @@
-weak 1 sesion A
-
-takeaway
-points whiche we have stolme from instructor
+week 1 sesion B
 
 
-homework
+takeaways
+
+Virtualization (Host, Hypervisor, Guest)
+Domain Controller, Services and Forest
+Corporate Network Architecture
+GitHub, Version Control and Commits
+Windows and Linux Network Configuration
+Snapshots and Recovery
 
 
-week 2 sesion B
+Homework results
 
+DC01 - Windows Server 2019 (10.10.10.10)
+- WS01 - Windows 10 (10.10.10.20)
+- lab-server - Ubuntu Server (10.10.10.30)
+- Configured Active Directory and DNS
+- Configured Internal Network and NAT
+- Tested network connectivity
+- Created VM snapshots
+
+Security Risks:
+
+1. Weak or reused passwords
+2. outdated software
