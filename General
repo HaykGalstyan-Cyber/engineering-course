@@ -25,3 +25,40 @@ Security Risks:
 
 1. Weak or reused passwords
 2. outdated software
+
+
+week 2 Session A
+
+
+Takeaways
+
+Takeaways
+
+- NIST Cybersecurity Framework (CSF)
+- CIS Controls and CIS Benchmarks
+- Preventive, Detective and Corrective Controls
+- MITRE ATT&CK Framework
+- Windows and Linux System Hardening
+- Group Policy Management (GPO)
+- AI Security and Data Privacy
+
+Homework results
+
+Blue Team (Hardening Team)
+
+- CIS 4.4 - Verified Windows Server Firewall and enabled Ubuntu Firewall (UFW).
+- CIS 4.5 - Configured Windows Workstation Firewall.
+- CIS 4.7 - Renamed default accounts and restricted Guest access on both Windows machines.
+- CIS 5.2 - Configured a minimum password length of 14 characters and verified password complexity.
+- CIS 7.3 - Configured automatic Windows Server updates.
+- CIS 10.1 - Verified Windows Defender protection and enabled antivirus checks for attachments.
+
+AI Assistance
+
+Used ChatGPT to understand CIS Benchmark requirements, explain commands and verify security configurations.
+
+Selected prompts (translated from Armenian)
+
+- How can I check the Linux firewall according to CIS Benchmarks?
+- How can I verify that the security settings are applied?
+- Which settings are required by the CIS Benchmarks?
