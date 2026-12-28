@@ -61,3 +61,28 @@ Selected prompts (translated from Armenian)
 - How can I check the Linux firewall according to CIS Benchmarks?
 - How can I verify that the security settings are applied?
 - Which settings are required by the CIS Benchmarks?
+
+
+Week 2 Session B
+
+Takeaways
+
+- Risk Assessment and Risk Mitigation
+- Vulnerability Assessment and Prioritization
+- SSH Key Authentication and GitHub Integration
+- Git Version Control (pull, add, commit, push)
+- AI Security, AI Routers 
+- Single Points of Failure in Security Systems
+
+
+Homework results
+
+- Created a CSV Risk Register based on previous CIS hardening activities.
+- Documented security risks, control types, test results and mitigation strategies.
+- File: Week-2-Risk-Register.csv
+
+AI Assistance
+
+Used ChatGPT to understand risk assessment, prepare the CSV risk register and configure SSH and Git.
+
+
